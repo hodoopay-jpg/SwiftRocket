@@ -1,0 +1,38 @@
+# ── 构建产物 ────────────────────────────────
+build
+build-device
+.build
+dist
+*.ipa
+*.xcarchive
+DerivedData/
+
+# ── 生成物：138 MB，用 scripts/build-libbox.sh 重建 ──
+SwiftRocket/Frameworks
+tools/SingBox.xcframework
+
+# ── 工具链与依赖缓存（数 GB）─────────────────
+tools/go
+tools/gopath
+tools/sing-box
+.tools
+
+# ── Xcode ──────────────────────────────────
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+SwiftRocket.xcodeproj/project.xcworkspace/xcuserdata/
+
+# ── 测试临时目录 ────────────────────────────
+.prototest/
+.protest/
+.ruletest/
+.smarttest/
+.regress/
+.loadtest/
+.run/
+*.log
+
+# ── 系统 ────────────────────────────────────
+.DS_Store
+__MACOSX/

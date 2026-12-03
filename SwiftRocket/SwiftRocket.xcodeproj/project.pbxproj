@@ -1,0 +1,450 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CC0000000000000000000040 /* SwiftRocketApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000020 /* SwiftRocketApp.swift */; };
+		CC0000000000000000000041 /* ServerProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000021 /* ServerProfile.swift */; };
+		CC0000000000000000000042 /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000022 /* ProfileStore.swift */; };
+		CC0000000000000000000043 /* ProxyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000023 /* ProxyManager.swift */; };
+		CC0000000000000000000044 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000024 /* RootView.swift */; };
+		CC0000000000000000000045 /* ServerEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000025 /* ServerEditView.swift */; };
+		CC0000000000000000000046 /* ImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000026 /* ImportView.swift */; };
+		CC0000000000000000000047 /* Format.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000027 /* Format.swift */; };
+		CC0000000000000000000048 /* Address.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000029 /* Address.swift */; };
+		CC0000000000000000000049 /* Cipher.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000002A /* Cipher.swift */; };
+		CC000000000000000000004A /* Crypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000002B /* Crypto.swift */; };
+		CC000000000000000000004B /* SOCKS5Server.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000002C /* SOCKS5Server.swift */; };
+		CC000000000000000000004C /* ShadowsocksClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000002D /* ShadowsocksClient.swift */; };
+		CC000000000000000000004D /* Socket.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000002E /* Socket.swift */; };
+		CC000000000000000000004E /* SSURL.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000002F /* SSURL.swift */; };
+		CC000000000000000000004F /* TrafficCounter.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000030 /* TrafficCounter.swift */; };
+		CC0000000000000000000050 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000028 /* Assets.xcassets */; };
+		CC0000000000000000000051 /* TLSStream.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000031 /* TLSStream.swift */; };
+		CC0000000000000000000052 /* ProxyProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000032 /* ProxyProtocol.swift */; };
+		CC0000000000000000000053 /* Trojan.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000033 /* Trojan.swift */; };
+		CC0000000000000000000054 /* VLESS.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000034 /* VLESS.swift */; };
+		CC0000000000000000000055 /* NodeLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000035 /* NodeLink.swift */; };
+
+		CC0000000000000000000056 /* SingBox.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000036 /* SingBox.xcframework */; };
+		CC0000000000000000000057 /* SingBoxConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000037 /* SingBoxConfig.swift */; };
+		CC0000000000000000000058 /* SingBoxEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000038 /* SingBoxEngine.swift */; };
+		CC0000000000000000000059 /* RoutingMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000039 /* RoutingMode.swift */; };
+		CC000000000000000000005A /* SubscriptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000003A /* SubscriptionService.swift */; };
+		CC000000000000000000005B /* SubscriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000003B /* SubscriptionView.swift */; };
+		CC000000000000000000005C /* YAML.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000003C /* YAML.swift */; };
+		CC000000000000000000005D /* ClashImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000003D /* ClashImporter.swift */; };
+		CC000000000000000000005E /* ClashAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000003E /* ClashAPIClient.swift */; };
+		CC000000000000000000005F /* LatencyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000003F /* LatencyStore.swift */; };
+		CC0000000000000000000062 /* SetupGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000061 /* SetupGuideView.swift */; };
+		CC0000000000000000000073 /* NodeSortOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000063 /* NodeSortOrder.swift */; };
+		CC0000000000000000000074 /* ClashConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000064 /* ClashConnection.swift */; };
+		CC0000000000000000000075 /* ConnectionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000065 /* ConnectionsView.swift */; };
+		CC0000000000000000000076 /* SubscriptionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000066 /* SubscriptionRecord.swift */; };
+		CC0000000000000000000077 /* ClashRuleExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000067 /* ClashRuleExtractor.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		CC0000000000000000000010 /* SwiftRocket.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftRocket.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC0000000000000000000020 /* SwiftRocketApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftRocketApp.swift; sourceTree = "<group>"; };
+		CC0000000000000000000021 /* ServerProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/ServerProfile.swift; sourceTree = "<group>"; };
+		CC0000000000000000000022 /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/ProfileStore.swift; sourceTree = "<group>"; };
+		CC0000000000000000000023 /* ProxyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Proxy/ProxyManager.swift; sourceTree = "<group>"; };
+		CC0000000000000000000024 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/RootView.swift; sourceTree = "<group>"; };
+		CC0000000000000000000025 /* ServerEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ServerEditView.swift; sourceTree = "<group>"; };
+		CC0000000000000000000026 /* ImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ImportView.swift; sourceTree = "<group>"; };
+		CC0000000000000000000027 /* Format.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Support/Format.swift; sourceTree = "<group>"; };
+		CC0000000000000000000028 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CC0000000000000000000029 /* Address.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Address.swift; sourceTree = "<group>"; };
+		CC000000000000000000002A /* Cipher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cipher.swift; sourceTree = "<group>"; };
+		CC000000000000000000002B /* Crypto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Crypto.swift; sourceTree = "<group>"; };
+		CC000000000000000000002C /* SOCKS5Server.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SOCKS5Server.swift; sourceTree = "<group>"; };
+		CC000000000000000000002D /* ShadowsocksClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShadowsocksClient.swift; sourceTree = "<group>"; };
+		CC000000000000000000002E /* Socket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Socket.swift; sourceTree = "<group>"; };
+		CC000000000000000000002F /* SSURL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSURL.swift; sourceTree = "<group>"; };
+		CC0000000000000000000030 /* TrafficCounter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrafficCounter.swift; sourceTree = "<group>"; };
+		CC0000000000000000000031 /* TLSStream.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TLSStream.swift; sourceTree = "<group>"; };
+		CC0000000000000000000032 /* ProxyProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxyProtocol.swift; sourceTree = "<group>"; };
+		CC0000000000000000000033 /* Trojan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trojan.swift; sourceTree = "<group>"; };
+		CC0000000000000000000034 /* VLESS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VLESS.swift; sourceTree = "<group>"; };
+		CC0000000000000000000035 /* NodeLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodeLink.swift; sourceTree = "<group>"; };
+
+		CC0000000000000000000036 /* SingBox.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = Frameworks/SingBox.xcframework; sourceTree = SOURCE_ROOT; };
+		CC0000000000000000000037 /* SingBoxConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engine/SingBoxConfig.swift; sourceTree = "<group>"; };
+		CC0000000000000000000038 /* SingBoxEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engine/SingBoxEngine.swift; sourceTree = "<group>"; };
+		CC0000000000000000000039 /* RoutingMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/RoutingMode.swift; sourceTree = "<group>"; };
+		CC000000000000000000003A /* SubscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionService.swift; sourceTree = "<group>"; };
+		CC000000000000000000003B /* SubscriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SubscriptionView.swift; sourceTree = "<group>"; };
+		CC000000000000000000003C /* YAML.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YAML.swift; sourceTree = "<group>"; };
+		CC000000000000000000003D /* ClashImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClashImporter.swift; sourceTree = "<group>"; };
+		CC000000000000000000003E /* ClashAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engine/ClashAPIClient.swift; sourceTree = "<group>"; };
+		CC000000000000000000003F /* LatencyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/LatencyStore.swift; sourceTree = "<group>"; };
+		CC0000000000000000000061 /* SetupGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SetupGuideView.swift; sourceTree = "<group>"; };
+		CC0000000000000000000063 /* NodeSortOrder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/NodeSortOrder.swift; sourceTree = "<group>"; };
+		CC0000000000000000000064 /* ClashConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/ClashConnection.swift; sourceTree = "<group>"; };
+		CC0000000000000000000065 /* ConnectionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ConnectionsView.swift; sourceTree = "<group>"; };
+		CC0000000000000000000066 /* SubscriptionRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/SubscriptionRecord.swift; sourceTree = "<group>"; };
+		CC0000000000000000000067 /* ClashRuleExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClashRuleExtractor.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CC000000000000000000000E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC0000000000000000000056 /* SingBox.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CC0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				CC0000000000000000000003 /* SwiftRocket */,
+				CC0000000000000000000004 /* ShadowsocksKit (core) */,
+				CC0000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CC0000000000000000000003 /* SwiftRocket */ = {
+			isa = PBXGroup;
+			children = (
+				CC0000000000000000000020 /* SwiftRocketApp.swift */,
+				CC0000000000000000000021 /* ServerProfile.swift */,
+				CC0000000000000000000022 /* ProfileStore.swift */,
+				CC0000000000000000000023 /* ProxyManager.swift */,
+				CC0000000000000000000024 /* RootView.swift */,
+				CC0000000000000000000025 /* ServerEditView.swift */,
+				CC0000000000000000000026 /* ImportView.swift */,
+				CC0000000000000000000027 /* Format.swift */,
+				CC0000000000000000000028 /* Assets.xcassets */,
+				CC0000000000000000000037 /* SingBoxConfig.swift */,
+				CC0000000000000000000038 /* SingBoxEngine.swift */,
+				CC000000000000000000003E /* ClashAPIClient.swift */,
+				CC0000000000000000000039 /* RoutingMode.swift */,
+				CC000000000000000000003B /* SubscriptionView.swift */,
+				CC000000000000000000003F /* LatencyStore.swift */,
+				CC0000000000000000000061 /* SetupGuideView.swift */,
+				CC0000000000000000000063 /* NodeSortOrder.swift */,
+				CC0000000000000000000064 /* ClashConnection.swift */,
+				CC0000000000000000000065 /* ConnectionsView.swift */,
+				CC0000000000000000000066 /* SubscriptionRecord.swift */,
+				CC0000000000000000000036 /* SingBox.xcframework */,
+			);
+			path = SwiftRocket;
+			sourceTree = "<group>";
+		};
+		CC0000000000000000000004 /* ShadowsocksKit (core) */ = {
+			isa = PBXGroup;
+			children = (
+				CC0000000000000000000029 /* Address.swift */,
+				CC000000000000000000002A /* Cipher.swift */,
+				CC000000000000000000002B /* Crypto.swift */,
+				CC000000000000000000002C /* SOCKS5Server.swift */,
+				CC000000000000000000002D /* ShadowsocksClient.swift */,
+				CC000000000000000000002E /* Socket.swift */,
+				CC000000000000000000002F /* SSURL.swift */,
+				CC0000000000000000000030 /* TrafficCounter.swift */,
+				CC000000000000000000003A /* SubscriptionService.swift */,
+				CC000000000000000000003C /* YAML.swift */,
+				CC000000000000000000003D /* ClashImporter.swift */,
+				CC0000000000000000000067 /* ClashRuleExtractor.swift */,
+				CC0000000000000000000031 /* TLSStream.swift */,
+				CC0000000000000000000032 /* ProxyProtocol.swift */,
+				CC0000000000000000000033 /* Trojan.swift */,
+				CC0000000000000000000034 /* VLESS.swift */,
+				CC0000000000000000000035 /* NodeLink.swift */,
+			);
+			name = "ShadowsocksKit (core)";
+			path = ../SSClient/Sources/ShadowsocksKit;
+			sourceTree = SOURCE_ROOT;
+		};
+		CC0000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CC0000000000000000000010 /* SwiftRocket.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CC0000000000000000000006 /* SwiftRocket */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC0000000000000000000008 /* Build configuration list for PBXNativeTarget "SwiftRocket" */;
+			buildPhases = (
+				CC000000000000000000000D /* Sources */,
+				CC000000000000000000000E /* Frameworks */,
+				CC000000000000000000000F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SwiftRocket;
+			productName = SwiftRocket;
+			productReference = CC0000000000000000000010 /* SwiftRocket.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CC0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					CC0000000000000000000006 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+				};
+			};
+			buildConfigurationList = CC0000000000000000000007 /* Build configuration list for PBXProject "SwiftRocket" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CC0000000000000000000002;
+			productRefGroup = CC0000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CC0000000000000000000006 /* SwiftRocket */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CC000000000000000000000F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC0000000000000000000050 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CC000000000000000000000D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC0000000000000000000040 /* SwiftRocketApp.swift in Sources */,
+				CC0000000000000000000041 /* ServerProfile.swift in Sources */,
+				CC0000000000000000000042 /* ProfileStore.swift in Sources */,
+				CC0000000000000000000043 /* ProxyManager.swift in Sources */,
+				CC0000000000000000000044 /* RootView.swift in Sources */,
+				CC0000000000000000000045 /* ServerEditView.swift in Sources */,
+				CC0000000000000000000046 /* ImportView.swift in Sources */,
+				CC0000000000000000000047 /* Format.swift in Sources */,
+				CC0000000000000000000048 /* Address.swift in Sources */,
+				CC0000000000000000000049 /* Cipher.swift in Sources */,
+				CC000000000000000000004A /* Crypto.swift in Sources */,
+				CC000000000000000000004B /* SOCKS5Server.swift in Sources */,
+				CC000000000000000000004C /* ShadowsocksClient.swift in Sources */,
+				CC000000000000000000004D /* Socket.swift in Sources */,
+				CC000000000000000000004E /* SSURL.swift in Sources */,
+				CC000000000000000000004F /* TrafficCounter.swift in Sources */,
+				CC0000000000000000000057 /* SingBoxConfig.swift in Sources */,
+				CC0000000000000000000058 /* SingBoxEngine.swift in Sources */,
+				CC000000000000000000005E /* ClashAPIClient.swift in Sources */,
+				CC0000000000000000000059 /* RoutingMode.swift in Sources */,
+				CC000000000000000000005A /* SubscriptionService.swift in Sources */,
+				CC000000000000000000005C /* YAML.swift in Sources */,
+				CC000000000000000000005D /* ClashImporter.swift in Sources */,
+				CC0000000000000000000077 /* ClashRuleExtractor.swift in Sources */,
+				CC000000000000000000005B /* SubscriptionView.swift in Sources */,
+				CC000000000000000000005F /* LatencyStore.swift in Sources */,
+				CC0000000000000000000062 /* SetupGuideView.swift in Sources */,
+				CC0000000000000000000073 /* NodeSortOrder.swift in Sources */,
+				CC0000000000000000000074 /* ClashConnection.swift in Sources */,
+				CC0000000000000000000075 /* ConnectionsView.swift in Sources */,
+				CC0000000000000000000076 /* SubscriptionRecord.swift in Sources */,
+				CC0000000000000000000051 /* TLSStream.swift in Sources */,
+				CC0000000000000000000052 /* ProxyProtocol.swift in Sources */,
+				CC0000000000000000000053 /* Trojan.swift in Sources */,
+				CC0000000000000000000054 /* VLESS.swift in Sources */,
+				CC0000000000000000000055 /* NodeLink.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CC0000000000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CC000000000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CC000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = SwiftRocket/Info.plist;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lresolv",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chuzu.swiftrocket;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CC000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = SwiftRocket/Info.plist;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lresolv",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chuzu.swiftrocket;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CC0000000000000000000007 /* Build configuration list for PBXProject "SwiftRocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC0000000000000000000009 /* Debug */,
+				CC000000000000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC0000000000000000000008 /* Build configuration list for PBXNativeTarget "SwiftRocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC000000000000000000000B /* Debug */,
+				CC000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CC0000000000000000000001 /* Project object */;
+}
