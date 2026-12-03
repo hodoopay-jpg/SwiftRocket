@@ -1,28 +1,28 @@
 SwiftRocket
-Copyright (C) 2026 SwiftRocket contributors
+Copyright (c) 2026 SwiftRocket contributors
 
-本程序是自由软件：你可以依据自由软件基金会发布的 GNU 通用公共许可证
-（第 3 版或你选择的任何更新版本）条款重新发布和/或修改它。
-
-本程序基于"希望它有用"的目的发布，但不提供任何担保，甚至不包含
-适销性或特定用途适用性的默示担保。详见 GNU 通用公共许可证。
-
-你应该已随本程序收到一份 GNU 通用公共许可证副本；如果没有，
-请见 <https://www.gnu.org/licenses/>。
+本仓库中由本项目编写的全部代码（SSClient/、SwiftRocket/、tools/bridge/、scripts/）
+采用 MIT 许可证，见 LICENSE。
 
 ────────────────────────────────────────────
+关于可选内核 sing-box
+────────────────────────────────────────────
 
-第三方组件
-──────────
+tools/bridge/ 与 scripts/build-libbox.sh 用于把 sing-box 编译成可选内核。
+sing-box 采用 **GPL-3.0**（并附带名称使用限制）：
 
-sing-box  (https://github.com/SagerNet/sing-box)
-  许可证: GPL-3.0
-  用途  : 通过 gomobile 编译为静态 XCFramework，作为可选代理内核嵌入 App。
-           因静态链接关系，本项目的 App 整体按 GPL-3.0 发布。
+  https://github.com/SagerNet/sing-box
 
-Shadowsocks 协议规范 (SIP004)
-  本项目的原生 Swift 引擎依据公开协议规范独立实现，未复制任何实现代码。
+构建方式决定许可证义务：
 
-本项目在测试期间使用了以下工具（不随源码分发）：
-  - shadowsocks-rust  (MIT)
-  - sing-box CLI      (GPL-3.0)
+  ┌─ 不链接 sing-box（scripts/toggle-engine.sh off）
+  │    产物只包含本项目代码 → 可依 MIT 分发 → **可上架 App Store / TestFlight**
+  │
+  └─ 链接 sing-box（默认，toggle-engine.sh on）
+       产物是包含 GPL-3.0 代码的结合作品 → 整体须遵循 GPL-3.0
+       且 GPL-3.0 与 App Store 条款（DRM / 使用限制）不兼容
+       → 只能自签、AltStore 等渠道分发，**不可上架 App Store**
+
+测试期使用的工具（不随源码分发）：
+  - sing-box CLI (GPL-3.0)
+  - shadowsocks-rust (MIT)

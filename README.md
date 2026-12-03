@@ -128,9 +128,17 @@ App 侧提供了若干无头启动参数，便于自动化验证：
 
 ## 许可证
 
-本项目整体按 **GPL-3.0** 发布，详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+本项目编写的代码采用 **MIT**，详见 [LICENSE](LICENSE)。
 
-原因：App 可选地静态链接 [sing-box](https://github.com/SagerNet/sing-box)（GPL-3.0），
-形成结合作品后整体必须遵循 GPL-3.0。
+但有一个重要的分叉 —— 取决于是否链接 sing-box：
 
-`SSClient/` 中的 Swift 协议实现为独立编写，可单独按更宽松的条款使用。
+| 构建方式 | 许可证 | 能否上架 App Store / TestFlight |
+|---|---|---|
+| `./scripts/toggle-engine.sh off` | **MIT** | ✅ 可以 |
+| `./scripts/toggle-engine.sh on`（默认） | **GPL-3.0** | ❌ 条款冲突 |
+
+因为 [sing-box](https://github.com/SagerNet/sing-box) 是 GPL-3.0，
+静态链接后整体成为结合作品；而 GPL-3.0 与 App Store 的 DRM / 使用限制不兼容
+（先例：2011 年 VLC 因此下架）。
+
+细节见 [NOTICE](NOTICE) 与 [TestFlight 上架文档](SwiftRocket/docs/TestFlight上架.md)。

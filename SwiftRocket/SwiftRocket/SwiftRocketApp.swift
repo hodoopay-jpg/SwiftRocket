@@ -4,6 +4,7 @@ extension Notification.Name {
     static let showSetupGuide = Notification.Name("showSetupGuide")
     static let showConnections = Notification.Name("showConnections")
     static let showVMessEditor = Notification.Name("showVMessEditor")
+    static let showAbout = Notification.Name("showAbout")
 }
 
 @main
@@ -112,6 +113,10 @@ struct SwiftRocketApp: App {
 
         if arguments.contains("--show-vmess-editor") {
             NotificationCenter.default.post(name: .showVMessEditor, object: nil)
+        }
+
+        if arguments.contains("--show-about") {
+            NotificationCenter.default.post(name: .showAbout, object: nil)
         }
 
         if arguments.contains("--test-latency") {

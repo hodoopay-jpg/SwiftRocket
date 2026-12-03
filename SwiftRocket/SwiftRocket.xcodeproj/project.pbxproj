@@ -30,7 +30,6 @@
 		CC0000000000000000000054 /* VLESS.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000034 /* VLESS.swift */; };
 		CC0000000000000000000055 /* NodeLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000035 /* NodeLink.swift */; };
 
-		CC0000000000000000000056 /* SingBox.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000036 /* SingBox.xcframework */; };
 		CC0000000000000000000057 /* SingBoxConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000037 /* SingBoxConfig.swift */; };
 		CC0000000000000000000058 /* SingBoxEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000038 /* SingBoxEngine.swift */; };
 		CC0000000000000000000059 /* RoutingMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000039 /* RoutingMode.swift */; };
@@ -47,6 +46,8 @@
 		CC0000000000000000000076 /* SubscriptionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000066 /* SubscriptionRecord.swift */; };
 		CC0000000000000000000077 /* ClashRuleExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000067 /* ClashRuleExtractor.swift */; };
 		CC0000000000000000000078 /* PortAllocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000068 /* PortAllocator.swift */; };
+		CC0000000000000000000079 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000069 /* AboutView.swift */; };
+		CC0000000000000000000056 /* SingBox.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000036 /* SingBox.xcframework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -74,7 +75,6 @@
 		CC0000000000000000000034 /* VLESS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VLESS.swift; sourceTree = "<group>"; };
 		CC0000000000000000000035 /* NodeLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodeLink.swift; sourceTree = "<group>"; };
 
-		CC0000000000000000000036 /* SingBox.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = Frameworks/SingBox.xcframework; sourceTree = SOURCE_ROOT; };
 		CC0000000000000000000037 /* SingBoxConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engine/SingBoxConfig.swift; sourceTree = "<group>"; };
 		CC0000000000000000000038 /* SingBoxEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engine/SingBoxEngine.swift; sourceTree = "<group>"; };
 		CC0000000000000000000039 /* RoutingMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/RoutingMode.swift; sourceTree = "<group>"; };
@@ -91,6 +91,8 @@
 		CC0000000000000000000066 /* SubscriptionRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/SubscriptionRecord.swift; sourceTree = "<group>"; };
 		CC0000000000000000000067 /* ClashRuleExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClashRuleExtractor.swift; sourceTree = "<group>"; };
 		CC0000000000000000000068 /* PortAllocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortAllocator.swift; sourceTree = "<group>"; };
+		CC0000000000000000000069 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/AboutView.swift; sourceTree = "<group>"; };
+		CC0000000000000000000036 /* SingBox.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = Frameworks/SingBox.xcframework; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -128,6 +130,7 @@
 				CC0000000000000000000028 /* Assets.xcassets */,
 				CC0000000000000000000037 /* SingBoxConfig.swift */,
 				CC0000000000000000000038 /* SingBoxEngine.swift */,
+				CC0000000000000000000036 /* SingBox.xcframework */,
 				CC000000000000000000003E /* ClashAPIClient.swift */,
 				CC0000000000000000000039 /* RoutingMode.swift */,
 				CC000000000000000000003B /* SubscriptionView.swift */,
@@ -136,8 +139,8 @@
 				CC0000000000000000000063 /* NodeSortOrder.swift */,
 				CC0000000000000000000064 /* ClashConnection.swift */,
 				CC0000000000000000000065 /* ConnectionsView.swift */,
+				CC0000000000000000000069 /* AboutView.swift */,
 				CC0000000000000000000066 /* SubscriptionRecord.swift */,
-				CC0000000000000000000036 /* SingBox.xcframework */,
 			);
 			path = SwiftRocket;
 			sourceTree = "<group>";
@@ -276,6 +279,7 @@
 				CC0000000000000000000073 /* NodeSortOrder.swift in Sources */,
 				CC0000000000000000000074 /* ClashConnection.swift in Sources */,
 				CC0000000000000000000075 /* ConnectionsView.swift in Sources */,
+				CC0000000000000000000079 /* AboutView.swift in Sources */,
 				CC0000000000000000000076 /* SubscriptionRecord.swift in Sources */,
 				CC0000000000000000000051 /* TLSStream.swift in Sources */,
 				CC0000000000000000000052 /* ProxyProtocol.swift in Sources */,

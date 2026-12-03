@@ -11,6 +11,7 @@ struct RootView: View {
     @State private var showingGuide = false
     @State private var searchText = ""
     @State private var showingConnections = false
+    @State private var showingAbout = false
     @AppStorage("nodeSortOrder") private var sortRaw = NodeSortOrder.manual.rawValue
     @State private var editingProfile: ServerProfile?
     @State private var copied = false
@@ -49,6 +50,12 @@ struct RootView: View {
                         } label: {
                             Label("订阅导入", systemImage: "arrow.down.circle")
                         }
+                        Divider()
+                        Button {
+                            showingAbout = true
+                        } label: {
+                            Label("关于", systemImage: "info.circle")
+                        }
                     } label: {
                         Label("导入", systemImage: "square.and.arrow.down")
                     }
@@ -76,11 +83,17 @@ struct RootView: View {
             .sheet(isPresented: $showingConnections) {
                 ConnectionsView()
             }
+            .sheet(isPresented: $showingAbout) {
+                AboutView()
+            }
             .onReceive(NotificationCenter.default.publisher(for: .showSetupGuide)) { _ in
                 showingGuide = true
             }
             .onReceive(NotificationCenter.default.publisher(for: .showConnections)) { _ in
                 showingConnections = true
+            }
+            .onReceive(NotificationCenter.default.publisher(for: .showAbout)) { _ in
+                showingAbout = true
             }
             .onReceive(NotificationCenter.default.publisher(for: .showVMessEditor)) { _ in
                 editingProfile = ServerProfile(
