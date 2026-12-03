@@ -46,6 +46,7 @@
 		CC0000000000000000000075 /* ConnectionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000065 /* ConnectionsView.swift */; };
 		CC0000000000000000000076 /* SubscriptionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000066 /* SubscriptionRecord.swift */; };
 		CC0000000000000000000077 /* ClashRuleExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000067 /* ClashRuleExtractor.swift */; };
+		CC0000000000000000000078 /* PortAllocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0000000000000000000068 /* PortAllocator.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -89,6 +90,7 @@
 		CC0000000000000000000065 /* ConnectionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ConnectionsView.swift; sourceTree = "<group>"; };
 		CC0000000000000000000066 /* SubscriptionRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/SubscriptionRecord.swift; sourceTree = "<group>"; };
 		CC0000000000000000000067 /* ClashRuleExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClashRuleExtractor.swift; sourceTree = "<group>"; };
+		CC0000000000000000000068 /* PortAllocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortAllocator.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -155,6 +157,7 @@
 				CC000000000000000000003C /* YAML.swift */,
 				CC000000000000000000003D /* ClashImporter.swift */,
 				CC0000000000000000000067 /* ClashRuleExtractor.swift */,
+				CC0000000000000000000068 /* PortAllocator.swift */,
 				CC0000000000000000000031 /* TLSStream.swift */,
 				CC0000000000000000000032 /* ProxyProtocol.swift */,
 				CC0000000000000000000033 /* Trojan.swift */,
@@ -266,6 +269,7 @@
 				CC000000000000000000005C /* YAML.swift in Sources */,
 				CC000000000000000000005D /* ClashImporter.swift in Sources */,
 				CC0000000000000000000077 /* ClashRuleExtractor.swift in Sources */,
+				CC0000000000000000000078 /* PortAllocator.swift in Sources */,
 				CC000000000000000000005B /* SubscriptionView.swift in Sources */,
 				CC000000000000000000005F /* LatencyStore.swift in Sources */,
 				CC0000000000000000000062 /* SetupGuideView.swift in Sources */,

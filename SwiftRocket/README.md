@@ -2,7 +2,7 @@
 
 一个 iOS 上的 Shadowsocks 客户端（小火箭类），**纯 Swift、零第三方依赖**，复用 `../SSClient` 的协议核心。
 
-![界面](docs/screenshot.jpg)
+![界面](docs/screenshot.png)
 
 ## 现在能做什么
 

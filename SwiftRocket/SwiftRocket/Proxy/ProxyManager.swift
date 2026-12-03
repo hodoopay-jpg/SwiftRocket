@@ -43,6 +43,8 @@ final class ProxyManager: ObservableObject {
         bytesUp: 0, bytesDown: 0, activeConnections: 0, totalConnections: 0
     )
     @Published private(set) var activeEngine: ServerProfile.Engine?
+    /// Set when the preferred port was taken and we moved to another one.
+    @Published private(set) var portNote: String?
     /// Live connection table from the Clash API (sing-box engine only).
     @Published private(set) var connections: [ClashConnection] = []
 
@@ -95,32 +97,54 @@ final class ProxyManager: ObservableObject {
             protocolType: protocolType
         )
 
-        do {
-            let socks = try SOCKS5Server(
-                bindHost: "127.0.0.1",
-                bindPort: listenPort,
-                configuration: configuration,
-                counter: counter
-            )
-            server = socks
-            status = .running(port: socks.boundPort, server: profile.endpoint)
+        // Never make the user hunt for a free port: walk forward until one binds.
+        for candidate in Self.portCandidates(from: listenPort) {
+            do {
+                let socks = try SOCKS5Server(
+                    bindHost: "127.0.0.1",
+                    bindPort: candidate,
+                    configuration: configuration,
+                    counter: counter
+                )
+                server = socks
+                let actual = socks.boundPort
+                notePortChange(preferred: listenPort, actual: actual)
+                status = .running(port: actual, server: profile.endpoint)
 
-            let thread = Thread { [weak self] in
-                do {
-                    try socks.run()
-                } catch {
-                    print("native engine exited: \(error)")
+                let thread = Thread { [weak self] in
+                    do {
+                        try socks.run()
+                    } catch {
+                        print("native engine exited: \(error)")
+                    }
+                    _ = self
                 }
-                _ = self
-            }
-            thread.name = "socks5-listener"
-            thread.qualityOfService = .userInitiated
-            thread.start()
+                thread.name = "socks5-listener"
+                thread.qualityOfService = .userInitiated
+                thread.start()
 
-            startStatsTimer()
-        } catch {
-            status = .failed(Self.friendlyMessage(for: error))
+                startStatsTimer()
+                return
+            } catch {
+                if Self.isAddressInUse(error) { continue }
+                status = .failed(Self.friendlyMessage(for: error))
+                return
+            }
         }
+        status = .failed("本机没有可用的代理端口，请关闭其他代理软件后重试")
+    }
+
+    private static func portCandidates(from preferred: UInt16, count: Int = 20) -> [UInt16] {
+        (0..<count).map { preferred &+ UInt16($0) }.filter { $0 >= 1024 }
+    }
+
+    private static func isAddressInUse(_ error: any Error) -> Bool {
+        if case ShadowsocksError.socket(_, let code) = error { return code == EADDRINUSE }
+        return false
+    }
+
+    private func notePortChange(preferred: UInt16, actual: UInt16) {
+        portNote = actual == preferred ? nil : "端口 \(preferred) 已被占用，已自动改用 \(actual)"
     }
 
     /// Turns raw errno noise into something a user can act on.
@@ -143,11 +167,18 @@ final class ProxyManager: ObservableObject {
             return
         }
 
+        // Probe before building the config — sing-box binds this exact port.
+        guard let port = PortAllocator.findAvailable(startingAt: listenPort) else {
+            status = .failed("本机没有可用的代理端口，请关闭其他代理软件后重试")
+            return
+        }
+        notePortChange(preferred: listenPort, actual: port)
+
         let configJSON: String
         do {
             configJSON = try SingBoxConfig.make(
                 profile: profile,
-                listenPort: listenPort,
+                listenPort: port,
                 customRules: customRules
             )
         } catch {
@@ -161,7 +192,6 @@ final class ProxyManager: ObservableObject {
         status = .starting
         let engine = singBox
         let endpoint = profile.endpoint
-        let port = listenPort
         let token = startToken
 
         DispatchQueue.global(qos: .userInitiated).async { [weak self] in
@@ -197,6 +227,7 @@ final class ProxyManager: ObservableObject {
         server = nil
         singBox.stop()
         activeEngine = nil
+        portNote = nil
         connections = []
         status = .stopped
         counter.reset()

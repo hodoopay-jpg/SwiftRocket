@@ -237,6 +237,16 @@ struct RootView: View {
                 }
                 .font(.caption)
                 .foregroundStyle(.secondary)
+
+                if let note = proxy.portNote {
+                    Text(note)
+                        .font(.caption2)
+                        .foregroundStyle(.secondary)
+                }
+
+                Text("保持 App 在前台，切到后台代理会暂停")
+                    .font(.caption2)
+                    .foregroundStyle(.orange.opacity(0.85))
             }
 
         case .starting:
@@ -429,16 +439,24 @@ struct RootView: View {
 
 
     /// The message under the node list explains what this build can and cannot do.
+    /// The port actually in use, so the instructions never contradict the UI.
+    private var currentPort: UInt16 {
+        if case .running(let port, _) = proxy.status { return port }
+        return proxy.listenPort
+    }
+
     private var limitationText: String {
+        let address = "127.0.0.1:" + String(currentPort)
         if proxy.activeEngine == .singBox {
             return """
-            App 内置 sing-box 内核，在 127.0.0.1:1080 同时提供 SOCKS5 与 HTTP 代理。
-            真机用法：设置 → Wi-Fi → 当前网络 → 配置代理 → 手动，填 127.0.0.1:1080。
+            App 内置 sing-box 内核，在 \(address) 同时提供 SOCKS5 与 HTTP 代理。
+            真机用法：设置 → Wi-Fi → 当前网络 → 配置代理 → 手动，填 \(address)。
+            端口被占用时会自动顺延，以上面显示的为准。
             需保持 App 在前台；后台常驻与全局 VPN 需要 NetworkExtension 权限（付费账号）。
             """
         }
         return """
-        当前为 App 内置的本地 SOCKS5 代理，iOS 系统设置不支持 SOCKS5，需应用自行配置。
+        当前为 App 内置的本地 SOCKS5 代理（\(address)），iOS 系统设置不支持 SOCKS5，需应用自行配置。
         切换到 sing-box 引擎可获得 HTTP 代理，从而被系统代理设置直接使用。
         """
     }
